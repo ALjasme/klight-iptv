@@ -63,8 +63,6 @@ http://185.9.2.18/chid_144/index.m3u8
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 tvg-id="JordanTV.jo@SD" tvg-logo="https://i.imgur.com/0XozB5N.png" group-title="قنوات عامة",Jordan TV
 https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
-#EXTINF:-1 tvg-id="RoyaTV.jo@SD" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="قنوات عامة",Roya TV (Jordan)
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LBC.sa@SD" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp" group-title="قنوات عامة",LBC
 http://185.9.2.18/chid_327/index.m3u8
 #EXTINF:-1 tvg-id="LBCInternational.lb@SD" tvg-logo="https://i.imgur.com/h26xtUv.png" group-title="قنوات عامة",LBC International
@@ -99,6 +97,10 @@ http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
 http://htvajyal.mada.ps:8888/ajyal/index.m3u8
 #EXTINF:-1 tvg-id="AlIttihadTV.lb@SD" tvg-logo="https://i.imgur.com/QMUjPXx.png" group-title="قنوات عامة",Al Ittihad TV
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg@SD" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png" group-title="قنوات عامة",Al Kahera Wal Nas
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg@SD" tvg-logo="https://i.imgur.com/5GVcS8t.png" group-title="قنوات عامة",Al Kahera Wal Nas 2
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 #EXTINF:-1 tvg-id="AlRasheedTV.iq@SD" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="قنوات عامة",Al Rasheed TV
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AlRayyanOldTV.qa@SD" tvg-logo="https://i.imgur.com/4qB5iN0.png" group-title="قنوات عامة",Al Rayyan Old TV
@@ -119,6 +121,8 @@ https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 #EXTINF:-1 tvg-id="AttessiaTV.tn@SD" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="قنوات عامة",Attessia TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+#EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="قنوات عامة",Bahia TV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png" group-title="قنوات عامة",beIN 4K
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-id="CBC.eg@SD" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="قنوات عامة",CBC (Egypt)
@@ -214,6 +218,8 @@ https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 #EXTINF:-1 tvg-id="TelvzaTV.tn@SD" tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="قنوات عامة",Telvza TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+#EXTINF:-1 tvg-id="TeN.eg@SD" tvg-logo="https://i.imgur.com/gMnn6PD.png" group-title="قنوات عامة",TeN
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 tvg-id="TunisnaTV.tn@SD" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="قنوات عامة",Tunisna TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 #EXTINF:-1 tvg-id="Turkmenistan.tm@SD" tvg-logo="https://i.imgur.com/iBBpBx4.png" group-title="قنوات عامة",Turkmenistan
@@ -338,6 +344,8 @@ https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 #EXTINF:-1 tvg-id="AnwarTV2.iq@SD" tvg-logo="https://i.imgur.com/yHZXPcn.png" http-referrer="https://odysee.com/" group-title="أخبار",Anwar TV2
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@World" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="أخبار",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-logo="https://i.imgur.com/AkFFrS7.png" group-title="أخبار",CGTN Arabic
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.iq@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="أخبار",Channel8
